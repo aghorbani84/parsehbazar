@@ -2,26 +2,29 @@
 <html lang="fa" dir="rtl">
   <head>
     <meta charset="utf-8" />
+    <!-- If YOUR merchant portal requests a domain-verification meta element, put the exact public element here. No example or active seal is bundled. -->
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#1e4035" />
     <meta
       name="description"
-      content="پارسه‌بازار؛ مجموعه‌ای از سفال، بافته، چوب و فلز برای خانه. ویترین را بگردید، نشان کنید و سبدتان را بسازید."
+      content="فروشگاه پارسه‌بازار؛ مشخصات قطعات کامپیوتر را بررسی کنید، رم و SSD را مقایسه کنید و لوازم جانبی و تجهیزات شبکه را ببینید."
     />
-    <title>پارسه‌بازار | دست‌سازه‌هایی برای خانه</title>
+    <title>پارسه‌بازار | بازار کامپیوتر و تجهیزات میز کار</title>
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
     <link rel="preload" href="/assets/fonts/vazirmatn.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/markazi.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/store.css" />
+    <link rel="stylesheet" href="/assets/lab.css" />
     <script type="module" src="/assets/store.js"></script>
+    <script type="module" src="/assets/business-ui.js"></script>
   </head>
-  <body id="top">
+  <body id="top" class="lab-site">
     <a href="#shop" class="skip">رفتن به محصولات</a>
     <div class="ribbon">
       <div class="wrap ribbon-in">
-        <span><i class="diamond"></i>بازاری برای هنرِ زندگیِ روزمره</span
+        <span><i class="diamond"></i>بازار تخصصی کامپیوتر و تجهیزات میز کار</span
         ><span class="latin" lang="en" dir="ltr"
-          >IRANIAN CRAFT &amp; DESIGN <i class="diamond"></i
+          >PARSEH LAB &nbsp; / &nbsp; HARDWARE &amp; GOODS <i class="diamond"></i
         ></span>
       </div>
     </div>
@@ -33,9 +36,9 @@
           ></a
         >
         <nav class="desktop-nav" aria-label="منوی اصلی">
-          <a href="#shop" data-do="all" class="nav-current">فروشگاه</a
-          ><button type="button" data-do="collections">مجموعه‌ها</button
-          ><a href="#story">داستان پارسه</a>
+          <a href="/?dept=pc#shop" data-do="dept" data-dept="pc" class="nav-current">بازار کامپیوتر</a
+          ><a href="/?dept=home#shop" data-do="dept" data-dept="home">خانه و زندگی</a
+          ><a href="/guide/">راهنمای ارتقا</a><a href="/support/">پشتیبانی</a>
         </nav>
         <div class="head-tools">
           <button class="icon-btn" data-do="search" aria-label="جست‌وجوی کالا">
@@ -54,107 +57,149 @@
       </div>
     </header>
     <main>
-      <section class="hero wrap" aria-labelledby="hero-title">
+      <section class="hero hero-lab wrap" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <div class="hero-ornament" aria-hidden="true"></div>
+          <div class="lab-grid" aria-hidden="true"></div>
           <div class="hero-inner">
-            <div class="kicker"><span class="short-line"></span>مجموعهٔ خانه و زندگی</div>
-            <h1 id="hero-title">روایتِ دست،<br /><em>برای خانه.</em></h1>
-            <p>از خاکِ سفال تا تار و پودِ گلیم؛ اشیایی با نقش ایرانی برای گوشه‌های آشنای خانه.</p>
-            <a class="btn primary hero-cta" href="#shop" data-do="all"
-              >گشتن در بازار <svg class="ic"><use href="/assets/icons.svg#arrow-left" /></svg
-            ></a>
+            <div class="kicker"><span class="short-line"></span>پروندهٔ اول: ارتقای کامپیوتر</div>
+            <h1 id="hero-title">قطعهٔ درست،<br /><em>برای سیستم تو.</em></h1>
+            <p>از حافظه و رم تا تجهیزات شبکه؛ مشخصات را کنار هم ببین و متناسب با دستگاهت انتخاب کن.</p>
+            <div class="hero-actions">
+              <a class="btn primary hero-cta" data-do="dept" data-dept="pc" href="/?dept=pc#shop"
+                >دیدن تجهیزات
+                <svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#arrow-left" /></svg></a
+              ><a class="hero-guide" href="/guide/"
+                >راهنمای ارتقا
+                <svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-left" /></svg
+              ></a>
+            </div>
           </div>
-          <div class="edition latin" dir="ltr" lang="en"><b>VOL. 01</b><span></span>THE EARTH EDIT</div>
+          <div class="edition latin" dir="ltr" lang="en">
+            <b>LAB SERIES 01</b><span></span>THE WORKBENCH
+          </div>
         </div>
         <figure class="hero-photo">
           <picture
-            ><source media="(max-width: 600px)" srcset="/assets/images/atelier-small.webp" />
+            ><source media="(max-width:600px)" srcset="/assets/images/workbench-small.webp" />
             <img
-              src="/assets/images/atelier.webp"
-              width="1264"
-              height="848"
-              alt="گلدان سفالی با شاخه‌های زیتون، پیالهٔ سبز و گلیم آجری در نور آفتاب"
-              fetchpriority="high" /></picture
-          ><img class="seal" src="/assets/seal.svg" width="90" height="90" alt="" />
+              src="/assets/images/workbench.webp"
+              width="1360"
+              height="912"
+              fetchpriority="high"
+              alt="میز کار کامپیوتر با کیس فلزی، قطعات داخلی و کیبورد مکانیکی"
+          /></picture>
+          <div class="photo-index" dir="ltr"><i></i> FIELD NOTES &nbsp; / &nbsp; 001</div>
           <figcaption>
-            <button data-do="detail" data-id="firuzeh" class="photo-link">
-              <span class="hotspot">+</span> در این قاب: پیالهٔ فیروزه
-              <svg class="ic"><use href="/assets/icons.svg#arrow-up-left" /></svg>
-            </button>
+            <a class="photo-link" href="/guide/#memory"
+              ><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#chip" /></svg> پیش از خرید
+              رم چه چیزهایی را بررسی کنیم؟
+              <svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-left" /></svg
+            ></a>
           </figcaption>
         </figure>
       </section>
       <section id="shop" class="catalog wrap" aria-labelledby="catalog-title">
         <div class="section-eyebrow">
-          <i class="diamond"></i><span class="latin" lang="en" dir="ltr">THE MARKET</span>
+          <i class="diamond"></i
+          ><span class="latin" lang="en" dir="ltr" id="dept-kicker">HARDWARE CATALOG</span>
         </div>
         <div class="catalog-top">
           <div class="section-title">
-            <h2 id="catalog-title">ویترین بازار</h2>
+            <h2 id="catalog-title">بازار کامپیوتر</h2>
             <span class="count-note" id="result-count" aria-live="polite"></span>
           </div>
-          <label class="sort-label"
-            ><svg class="ic"><use href="/assets/icons.svg#sort" /></svg
-            ><span class="sr-only">مرتب‌سازی محصولات</span
-            ><select id="sort">
-              <option value="curated">پیشنهاد پارسه</option>
-              <option value="low">ارزان‌ترین</option>
-              <option value="high">گران‌ترین</option>
-              <option value="name">به‌ترتیب نام</option></select
-            ><svg class="ic tiny"><use href="/assets/icons.svg#down" /></svg
-          ></label>
-        </div>
-        <div class="filters" id="filters" aria-label="دسته‌بندی محصولات"></div>
-        <div class="criteria" id="criteria" hidden></div>
-        <div class="product-grid" id="products"></div>
-        <noscript><p>برای جست‌وجو و استفاده از سبد خرید، جاوااسکریپت مرورگر را فعال کنید.</p></noscript>
-        <div class="market-end">
-          <span></span><svg class="ic"><use href="/assets/icons.svg#spark" /></svg><span></span>
-        </div>
-      </section>
-      <section class="story wrap" id="story" aria-labelledby="story-heading">
-        <div class="story-graphic" aria-hidden="true">
-          <img src="/assets/mark.svg" alt="" width="95" height="95" /><span
-            class="latin"
-            lang="en"
-            dir="ltr"
-            >EST. IN IMAGINATION</span
-          >
-        </div>
-        <div class="story-text">
-          <div class="section-eyebrow">
-            <i class="diamond"></i><span class="latin" lang="en" dir="ltr">THE PARSEH STORY</span>
+          <div class="catalog-tools">
+            <button id="compare-open" class="compare-open" data-do="compare">
+              <svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#compare" /></svg> مقایسه
+              <b id="compare-count">۰</b></button
+            ><label class="sort-label"
+              ><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#sort" /></svg
+              ><span class="sr-only">مرتب‌سازی محصولات</span
+              ><select id="sort">
+                <option value="curated">پیشنهاد پارسه</option>
+                <option value="low">ارزان‌ترین</option>
+                <option value="high">گران‌ترین</option>
+                <option value="name">به‌ترتیب نام</option></select
+              ><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#down" /></svg
+            ></label>
           </div>
-          <h2 id="story-heading">یک بازار کوچک، برای خانه‌های واقعی.</h2>
-          <p>
-            پارسه‌بازار از یک فکر ساده شروع می‌شود: وسایل خانه فقط برای استفاده نیستند؛ بافت، رنگ و ردِ
-            دستی که آن‌ها را ساخته هم بخشی از زندگی ماست. این مجموعهٔ نمونه روایتی از همان نگاه است.
-          </p>
-          <button class="text-link" data-do="collections">
-            شناخت مجموعه‌ها <svg class="ic"><use href="/assets/icons.svg#arrow-left" /></svg>
-          </button>
+        </div>
+        <div class="filters lab-filters" id="filters" aria-label="دسته‌بندی محصولات"></div>
+        <div class="criteria" id="criteria" hidden></div>
+        <p class="catalog-disclosure" id="sample-note" hidden></p>
+        <div class="product-grid" id="products"></div>
+        <noscript
+          ><p>
+            برای دیدن محصولات و استفاده از سبد خرید، جاوااسکریپت را فعال کنید.
+            <a href="/support/">اطلاعات فروشگاه</a>
+          </p></noscript
+        >
+        <div class="market-end">
+          <span></span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#chip" /></svg
+          ><span></span>
         </div>
       </section>
-    </main>
-    <footer class="wrap foot">
-      <div class="foot-top">
-        <a class="brand" href="#top"
-          ><img src="/assets/mark.svg" width="34" height="34" alt="" /><span
-            ><b>پارسه‌بازار</b><small lang="en" dir="ltr">PARSEHBAZAR</small></span
-          ></a
-        >
-        <div class="foot-nav">
-          <button data-do="guide">راهنمای سفارش</button><button data-do="privacy">حریم خصوصی</button
-          ><a href="#top"
-            >بازگشت به بالا <svg class="ic"><use href="/assets/icons.svg#up" /></svg
+      <section class="lab-guides wrap" aria-labelledby="guides-title">
+        <div class="guide-block-title">
+          <div class="section-eyebrow">
+            <i class="diamond"></i><span class="latin" dir="ltr">BUYER’S HANDBOOK</span>
+          </div>
+          <h2 id="guides-title">قبل از خرید، بررسی کن.</h2>
+          <p>سه راهنمای کوتاه برای یک انتخاب سازگار.</p>
+        </div>
+        <div class="handbook-list">
+          <a href="/guide/#storage"
+            ><b dir="ltr">01</b><span>اس‌اس‌دی SATA یا NVMe؟</span
+            ><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-left" /></svg></a
+          ><a href="/guide/#memory"
+            ><b dir="ltr">02</b><span>کدام رم به دستگاه من می‌خورد؟</span
+            ><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-left" /></svg></a
+          ><a href="/guide/#network"
+            ><b dir="ltr">03</b><span>شبکه و درگاه مناسب میز کار</span
+            ><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-left" /></svg
           ></a>
         </div>
+      </section>
+      <section class="home-strip wrap">
+        <img
+          src="/assets/images/atelier-small.webp"
+          loading="lazy"
+          width="210"
+          height="125"
+          alt="مجموعهٔ سفال و گلیم"
+        />
+        <div>
+          <span class="latin" lang="en" dir="ltr">THE ORIGINAL COLLECTION</span>
+          <h2>راستهٔ خانه و زندگی</h2>
+          <p>سفال، چوب و بافته‌های پارسه هنوز اینجاست.</p>
+        </div>
+        <a class="btn secondary" href="/?dept=home#shop" data-do="dept" data-dept="home"
+          >رفتن به مجموعه
+          <svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#arrow-left" /></svg
+        ></a>
+      </section>
+    </main>
+    <footer class="wrap foot lab-foot">
+      <div class="foot-top">
+        <a class="brand" href="/"
+          ><img src="/assets/mark.svg" width="35" height="35" alt="" /><span
+            ><b>پارسه‌بازار</b><small dir="ltr" lang="en">PARSEHBAZAR</small></span
+          ></a
+        >
+        <nav class="foot-nav" aria-label="خدمات مشتریان">
+          <a href="/support/#about">دربارهٔ فروشگاه</a><a href="/support/#contact">تماس با فروشنده</a
+          ><a href="/support/#delivery">ارسال</a><a href="/support/#returns">مرجوعی و گارانتی</a
+          ><a href="/support/#terms">شرایط خرید</a><a href="/support/#privacy">حریم خصوصی</a>
+        </nav>
       </div>
       <div class="foot-bottom">
-        <span>ویترین نمونهٔ خانه و زندگی · قیمت‌ها به تومان</span
-        ><span class="latin" dir="ltr" lang="en">PARSEHBAZAR &nbsp; / &nbsp; EDITION 01</span>
+        <a href="/support/#trust"
+          >وضعیت اینماد
+          <svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-left" /></svg></a
+        ><a href="/?track=1#shop">پیگیری سفارش</a
+        ><span class="latin" dir="ltr" lang="en">PARSEHBAZAR &nbsp; / &nbsp; LAB EDITION</span>
       </div>
+      <div data-trust-badge class="footer-badge" hidden></div>
     </footer>
     <dialog id="panel" class="panel" aria-labelledby="panel-title">
       <div class="panel-in">

@@ -39,7 +39,7 @@ http
         res.end();
         return;
       }
-      const filename = path.resolve(root, '.' + (p === '/' ? '/index.html' : p));
+      const filename = path.resolve(root, '.' + (p.endsWith('/') ? p + 'index.html' : p));
       const rel = path.relative(root, filename);
       if (
         rel.startsWith('..') ||

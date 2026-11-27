@@ -8,6 +8,10 @@ export async function onRequest({ request, env }) {
     return json({ error: 'مبدأ درخواست پذیرفته نشد.' }, 403);
   if (request.headers.get('content-type')?.split(';')[0].trim().toLowerCase() !== 'application/json')
     return json({ error: 'نوع داده باید JSON باشد.' }, 415);
+  if (env.SALES_MODE && !['cod', 'quote'].includes(env.SALES_MODE))
+    return json({ error: 'دریافت درخواست واقعی فعال نیست.' }, 503);
+  if (env.SALES_MODE === 'cod')
+    return json({ error: 'فروشگاه در حالت پرداخت در محل است؛ صفحه را تازه کنید.' }, 409);
   if (!env.DB) return json({ error: 'ثبت سفارش واقعی در نسخهٔ نمایشی فعال نیست.' }, 503);
   try {
     return await saveOrder(env.DB, validateOrder(await readJson(request)));

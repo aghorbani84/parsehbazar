@@ -1,12 +1,13 @@
 {
   "name": "parsehbazar",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "A Persian craft storefront for Cloudflare Pages with optional D1 order requests.",
+  "description": "Persian computer and lifestyle store for Cloudflare Pages; catalog comparison, D1 order requests and optional cash-on-delivery checkout.",
   "type": "module",
   "scripts": {
     "dev": "node scripts/preview.mjs",
-    "test": "node --test tests/*.test.js"
+    "test": "node --test tests/*.test.js",
+    "check:launch": "node scripts/check-launch.mjs"
   },
   "engines": {
     "node": ">=20"

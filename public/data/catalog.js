@@ -1,5 +1,6 @@
+import { computerCategories, computerProducts } from './hardware.js';
 // Shared by the storefront AND the Pages Function. Prices are integer tomans, not rials.
-export const categories = [
+const craftCategories = [
   {
     id: 'ceramic',
     name: 'سفال و سرامیک',
@@ -17,7 +18,7 @@ export const categories = [
   { id: 'wood', name: 'چوب', icon: 'leaf', cover: 'aban', description: 'رگه‌های زندهٔ چوب' },
   { id: 'metal', name: 'فلز', icon: 'sun', cover: 'roshan', description: 'گرمای مس و برنج' }
 ];
-export const products = [
+const craftProducts = [
   {
     id: 'mahoor',
     name: 'گلدان سفالی ماهور',
@@ -96,6 +97,15 @@ export const products = [
       'راه‌های باریک روناسی روی پارچهٔ پنبه‌ای و ریشه‌های کوتاه گره‌خورده؛ ساده برای استفادهٔ هر روز.',
     care: 'با آب سرد و شویندهٔ ملایم شسته و در سایه خشک شود.'
   }
+];
+// Set sample:false ONLY after confirming the actual product, price, specification, warranty, and photos.
+export const categories = [
+  ...computerCategories.map((c) => ({ ...c, department: 'pc' })),
+  ...craftCategories.map((c) => ({ ...c, department: 'home' }))
+];
+export const products = [
+  ...computerProducts.map((p) => ({ ...p, department: 'pc' })),
+  ...craftProducts.map((p) => ({ sample: true, ...p, department: 'home' }))
 ];
 export const MAX_QTY = 8;
 export const byId = new Map(products.map((p) => [p.id, p]));
