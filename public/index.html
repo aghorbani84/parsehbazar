@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#1e4035" />
+    <meta
+      name="description"
+      content="پارسه‌بازار؛ مجموعه‌ای از سفال، بافته، چوب و فلز برای خانه. ویترین را بگردید، نشان کنید و سبدتان را بسازید."
+    />
+    <title>پارسه‌بازار | دست‌سازه‌هایی برای خانه</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="preload" href="/assets/fonts/vazirmatn.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/markazi.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/store.css" />
+    <script type="module" src="/assets/store.js"></script>
+  </head>
+  <body id="top">
+    <a href="#shop" class="skip">رفتن به محصولات</a>
+    <div class="ribbon">
+      <div class="wrap ribbon-in">
+        <span><i class="diamond"></i>بازاری برای هنرِ زندگیِ روزمره</span
+        ><span class="latin" lang="en" dir="ltr"
+          >IRANIAN CRAFT &amp; DESIGN <i class="diamond"></i
+        ></span>
+      </div>
+    </div>
+    <header class="mast">
+      <div class="wrap mast-in">
+        <a class="brand" href="#top" aria-label="پارسه‌بازار؛ خانه"
+          ><img src="/assets/mark.svg" width="44" height="44" alt="" /><span
+            ><b>پارسه‌بازار</b><small dir="ltr" lang="en">PARSEHBAZAR</small></span
+          ></a
+        >
+        <nav class="desktop-nav" aria-label="منوی اصلی">
+          <a href="#shop" data-do="all" class="nav-current">فروشگاه</a
+          ><button type="button" data-do="collections">مجموعه‌ها</button
+          ><a href="#story">داستان پارسه</a>
+        </nav>
+        <div class="head-tools">
+          <button class="icon-btn" data-do="search" aria-label="جست‌وجوی کالا">
+            <svg class="ic"><use href="/assets/icons.svg#search" /></svg></button
+          ><button class="icon-btn head-heart" data-do="saved" aria-label="نشان‌شده‌ها">
+            <svg class="ic"><use href="/assets/icons.svg#heart" /></svg
+            ><i id="saved-dot" hidden></i></button
+          ><span class="tool-rule"></span
+          ><button class="bag-btn" data-do="cart" aria-label="نمایش سبد خرید">
+            <svg class="ic"><use href="/assets/icons.svg#bag" /></svg
+            ><span class="bag-label">سبد خرید</span><b id="bag-count">۰</b></button
+          ><button class="icon-btn menu-btn" data-do="menu" aria-label="باز کردن منو">
+            <svg class="ic"><use href="/assets/icons.svg#menu" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="hero-ornament" aria-hidden="true"></div>
+          <div class="hero-inner">
+            <div class="kicker"><span class="short-line"></span>مجموعهٔ خانه و زندگی</div>
+            <h1 id="hero-title">روایتِ دست،<br /><em>برای خانه.</em></h1>
+            <p>از خاکِ سفال تا تار و پودِ گلیم؛ اشیایی با نقش ایرانی برای گوشه‌های آشنای خانه.</p>
+            <a class="btn primary hero-cta" href="#shop" data-do="all"
+              >گشتن در بازار <svg class="ic"><use href="/assets/icons.svg#arrow-left" /></svg
+            ></a>
+          </div>
+          <div class="edition latin" dir="ltr" lang="en"><b>VOL. 01</b><span></span>THE EARTH EDIT</div>
+        </div>
+        <figure class="hero-photo">
+          <picture
+            ><source media="(max-width: 600px)" srcset="/assets/images/atelier-small.webp" />
+            <img
+              src="/assets/images/atelier.webp"
+              width="1264"
+              height="848"
+              alt="گلدان سفالی با شاخه‌های زیتون، پیالهٔ سبز و گلیم آجری در نور آفتاب"
+              fetchpriority="high" /></picture
+          ><img class="seal" src="/assets/seal.svg" width="90" height="90" alt="" />
+          <figcaption>
+            <button data-do="detail" data-id="firuzeh" class="photo-link">
+              <span class="hotspot">+</span> در این قاب: پیالهٔ فیروزه
+              <svg class="ic"><use href="/assets/icons.svg#arrow-up-left" /></svg>
+            </button>
+          </figcaption>
+        </figure>
+      </section>
+      <section id="shop" class="catalog wrap" aria-labelledby="catalog-title">
+        <div class="section-eyebrow">
+          <i class="diamond"></i><span class="latin" lang="en" dir="ltr">THE MARKET</span>
+        </div>
+        <div class="catalog-top">
+          <div class="section-title">
+            <h2 id="catalog-title">ویترین بازار</h2>
+            <span class="count-note" id="result-count" aria-live="polite"></span>
+          </div>
+          <label class="sort-label"
+            ><svg class="ic"><use href="/assets/icons.svg#sort" /></svg
+            ><span class="sr-only">مرتب‌سازی محصولات</span
+            ><select id="sort">
+              <option value="curated">پیشنهاد پارسه</option>
+              <option value="low">ارزان‌ترین</option>
+              <option value="high">گران‌ترین</option>
+              <option value="name">به‌ترتیب نام</option></select
+            ><svg class="ic tiny"><use href="/assets/icons.svg#down" /></svg
+          ></label>
+        </div>
+        <div class="filters" id="filters" aria-label="دسته‌بندی محصولات"></div>
+        <div class="criteria" id="criteria" hidden></div>
+        <div class="product-grid" id="products"></div>
+        <noscript><p>برای جست‌وجو و استفاده از سبد خرید، جاوااسکریپت مرورگر را فعال کنید.</p></noscript>
+        <div class="market-end">
+          <span></span><svg class="ic"><use href="/assets/icons.svg#spark" /></svg><span></span>
+        </div>
+      </section>
+      <section class="story wrap" id="story" aria-labelledby="story-heading">
+        <div class="story-graphic" aria-hidden="true">
+          <img src="/assets/mark.svg" alt="" width="95" height="95" /><span
+            class="latin"
+            lang="en"
+            dir="ltr"
+            >EST. IN IMAGINATION</span
+          >
+        </div>
+        <div class="story-text">
+          <div class="section-eyebrow">
+            <i class="diamond"></i><span class="latin" lang="en" dir="ltr">THE PARSEH STORY</span>
+          </div>
+          <h2 id="story-heading">یک بازار کوچک، برای خانه‌های واقعی.</h2>
+          <p>
+            پارسه‌بازار از یک فکر ساده شروع می‌شود: وسایل خانه فقط برای استفاده نیستند؛ بافت، رنگ و ردِ
+            دستی که آن‌ها را ساخته هم بخشی از زندگی ماست. این مجموعهٔ نمونه روایتی از همان نگاه است.
+          </p>
+          <button class="text-link" data-do="collections">
+            شناخت مجموعه‌ها <svg class="ic"><use href="/assets/icons.svg#arrow-left" /></svg>
+          </button>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap foot">
+      <div class="foot-top">
+        <a class="brand" href="#top"
+          ><img src="/assets/mark.svg" width="34" height="34" alt="" /><span
+            ><b>پارسه‌بازار</b><small lang="en" dir="ltr">PARSEHBAZAR</small></span
+          ></a
+        >
+        <div class="foot-nav">
+          <button data-do="guide">راهنمای سفارش</button><button data-do="privacy">حریم خصوصی</button
+          ><a href="#top"
+            >بازگشت به بالا <svg class="ic"><use href="/assets/icons.svg#up" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>ویترین نمونهٔ خانه و زندگی · قیمت‌ها به تومان</span
+        ><span class="latin" dir="ltr" lang="en">PARSEHBAZAR &nbsp; / &nbsp; EDITION 01</span>
+      </div>
+    </footer>
+    <dialog id="panel" class="panel" aria-labelledby="panel-title">
+      <div class="panel-in">
+        <header class="panel-head">
+          <div>
+            <span id="panel-kicker" class="latin" dir="ltr" lang="en"></span>
+            <h2 id="panel-title" tabindex="-1"></h2>
+          </div>
+          <button type="button" class="icon-btn close-btn" data-do="close" aria-label="بستن پنجره">
+            <svg class="ic"><use href="/assets/icons.svg#close" /></svg>
+          </button>
+        </header>
+        <div id="panel-body" class="panel-body"></div>
+      </div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
